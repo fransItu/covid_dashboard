@@ -1,0 +1,4 @@
+PHP 8.0 or newer
+PHP JSON extension enabled
+Browser internet access for Chart.js CDN
+No Composer dependencies required
